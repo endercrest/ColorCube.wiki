@@ -1,4 +1,4 @@
-### Requirements
+## Requirements
 * [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/) - Needed to create arenas and lobby
 * [Texture Pack](http://musclecraft.net/downloads/textures/Fruit_Salad_COLOR_CUBE_1.0.0.zip) **(Optional)** - Texture Pack by MuscleCraft
 
