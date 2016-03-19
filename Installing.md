@@ -11,4 +11,4 @@ First, head over to the download page [here](http://dev.bukkit.org/bukkit-plugin
 
 ***
 
-Installing || [Setup Global Lobby](https://github.com/endercrest/ColorCube/wiki/Global-Lobby) >>
+Installing || [[Global Lobby]] >>
