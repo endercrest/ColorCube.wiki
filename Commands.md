@@ -6,7 +6,7 @@
 * /cc spectate <id> - Spectate a game.
 * /cc menuitem - Gives the player another menu item to open GUI
 
-### Admin Commnads
+### Admin Commands
 * /cc createarena - Creates a new arena in the world edit selection
 * /cc createlobby <id> - Creates a new lobby in the world edit selection for the arena
 * /cc setlobbyspawn - Sets lobby spawn for arena(Must be in the lobby)
