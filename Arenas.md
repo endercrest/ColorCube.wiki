@@ -7,4 +7,4 @@ Once the global lobby has been set, the next thing to do is make a selection wit
 
 Now that the arena has been created, it is time to set the spawns. "/cc setspawn next" to set the next spawn point at the place were you are standing. The number of spots in your arena is determined by the number spawns that you set.
 
-<< [Setting Global Spawn](https://github.com/endercrest/ColorCube/wiki/Global-Lobby) || Creating Arenas || Create Arena Lobbies >>
+<< [Setting Global Spawn](https://github.com/endercrest/ColorCube/wiki/Global-Lobby) || Creating Arenas || [Create Arena Lobbies](https://github.com/endercrest/ColorCube/wiki/Arena-Lobbies) >>
