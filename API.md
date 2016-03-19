@@ -18,4 +18,4 @@ When a team wins a game this event is called. This event is not cancellable. You
 ## Powerup API
 Coming in a future update.
 
-<< [Additional Information](https://github.com/endercrest/ColorCube/wiki/Additional-Info) || API 
+<< [[Additional Information]] || API 
