@@ -1,6 +1,6 @@
 ### Player Permissions:
 
-* cc.arena.join.<arena id> - Gives the player the permission to join that arena
+* cc.arena.join.\<arena id\> - Gives the player the permission to join that arena
 * cc.arena.join.* - Gives the player the permission to join all arenas
 * cc.arena.vote - Gives the player permission to vote in an arena.
 * cc.arena.spectate.<arena id> - Gives player the permission to spectate arena.
