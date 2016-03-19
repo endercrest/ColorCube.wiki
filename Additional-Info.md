@@ -21,4 +21,4 @@ Blocks can now be configured to allow for other blocks to be paintable. To see t
 
 In version 0.5.0-BETA and above, there is an option to enable pvp damage inside an arena. To enable this for your arena you must enter your systems.yml file. Find your arena via it's id under the arenas section. There will be a pvp option and you will want to set it as true.
 
-<< [Creating Lobby Signs](https://github.com/endercrest/ColorCube/wiki/Lobby-Signs) || Additional Information || API >>
+<< [Creating Lobby Signs](https://github.com/endercrest/ColorCube/wiki/Lobby-Signs) || Additional Information || [API](https://github.com/endercrest/ColorCube/wiki/API) >>
