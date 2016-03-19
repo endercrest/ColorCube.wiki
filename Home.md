@@ -23,11 +23,13 @@ This mini-game is aimed to bring automation and fully functioning gaming system 
 * Arena Restoration
 * Arena Protection and much more!
 ***
+
 ## Requirements
 Before starting this plugin, one plugin is required:
 * [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/) - Needed to create arenas and lobbies
 I would also recommend MuscleCraft's TexturePack: [Download Here](http://musclecraft.net/downloads/textures/Fruit_Salad_COLOR_CUBE_1.0.0.zip)
 ***
+
 ## Upcoming Features
 ColorCube has not yet been completed. There is much to still be added.
 
