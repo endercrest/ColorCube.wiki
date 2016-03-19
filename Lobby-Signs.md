@@ -13,10 +13,4 @@ Customizing lobby signs is super easy. In the plugin.yml under sign: you can set
 * status - The status of the game
 * spectators - The number of spectators in-game.
 
-sign:  
-  line1: '&f[&0ColorCube&f]'  
-  line2: '&f[&0{$arenaname}&f]'  
-  line3: '{$players} / {$maxplayers}'  
-  line4: '{$status}'
-
 << [Creating Arena Lobbies](https://github.com/endercrest/ColorCube/wiki/Arena-Lobbies) || Creating Lobby Signs || Additional Information >>
