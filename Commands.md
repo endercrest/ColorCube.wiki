@@ -1,6 +1,3 @@
-## Commands
-***
-
 ### Player Commands
 * /cc join <id> - Join a game
 * /cc leave - Leave the game
@@ -8,6 +5,7 @@
 * /cc vote - Will add a vote to the vote tally to start the arena
 * /cc spectate <id> - Spectate a game.
 * /cc menuitem - Gives the player another menu item to open GUI
+
 ### Admin Commnads
 * /cc createarena - Creates a new arena in the world edit selection
 * /cc createlobby <id> - Creates a new lobby in the world edit selection for the arena
