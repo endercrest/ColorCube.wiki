@@ -1,4 +1,4 @@
-![](http://dev.bukkit.org/media/images/79/441/NDR0HIj.png)
+![](https://camo.githubusercontent.com/54ea759967251177b762a6c17ba6d561dbfc8051/68747470733a2f2f692e6779617a6f2e636f6d2f35623832363566396439636131333536626638663737616539643330656333382e706e67)
 ColorCube is a plugin that is aiming to create a fully automated mini-game experience. The plugin was created to be easy to use on any server. The mini-game is based off of [ColorCube by MuscleCraft](http://www.minecraftforum.net/forums/mapping-and-modding/maps/2112617-14w25b-color-cube-a-painting-minigame-by)
 
 ## Features
