@@ -1,4 +1,4 @@
-[[[https://www.spigotmc.org/data/resource_icons/20/20313.jpg|alt="ColorCube Logo"|height=210px|width=210px]]]()
+[[[https://media-elerium.cursecdn.com/avatars/76/255/636171544731936957.png|alt="ColorCube Logo"|height=210px|width=210px]]]()
 ColorCube
 ===============
 
