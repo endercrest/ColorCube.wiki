@@ -1,4 +1,4 @@
-![](http://dev.bukkit.org/media/images/79/441/NDR0HIj.png)
+![](https://www.spigotmc.org/attachments/colorcube-png.192932/)
 ## Plugin API
 ### Events
 There are currently 4 events. PlayerJoinArenaEvent, PlayerLeaveArenaEvent, PlayerPowerupEvent, and TeamWinEvent.
