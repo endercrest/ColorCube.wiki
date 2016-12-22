@@ -1,4 +1,4 @@
-![](http://dev.bukkit.org/media/images/79/441/NDR0HIj.png)
+![](https://www.spigotmc.org/attachments/colorcube-png.192932/)
 ## Explosive Blocks
 
 Now that your arena has been created you can place in black stained clay to have explosive blocks that launch players. This just adds a little bit of random elements to your arena.
