@@ -1,7 +1,7 @@
 ![](https://www.spigotmc.org/attachments/colorcube-png.192932/)
 ## Step 7: Creating Lobby Signs
 
-Lobby Signs can be useful when setting up a lobby zone for players to join games. With lobby signs players can right click on them to join that arena. To set up a sign first place the sign where you would like it. Then look at the sign and type /cc createsign <id>. The id is the id of the game you would like it to be associated with. Now the sign is created.
+Lobby Signs can be useful when setting up a lobby zone for players to join games. With lobby signs players can right click on them to join that arena. To set up a sign first place the sign where you would like it. Then look at the sign and type /cc createsign \<id>. The id is the id of the game you would like it to be associated with. Now the sign is created.
 
 ## Step 8: Customizing Lobby Signs
 
