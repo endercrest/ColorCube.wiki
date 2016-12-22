@@ -1,4 +1,4 @@
-![](http://dev.bukkit.org/media/images/79/441/NDR0HIj.png)
+![](https://www.spigotmc.org/attachments/colorcube-png.192932/)
 
 ### Step 2: Global Lobby Spawn
 
