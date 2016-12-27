@@ -19,6 +19,16 @@ Blocks can now be configured to allow for other blocks to be paintable. To see t
 
 ## Arena Configuration
 
-In version 0.5.0-BETA and above, there is an option to enable pvp damage inside an arena. To enable this for your arena you must enter your systems.yml file. Find your arena via it's id under the arenas section. There will be a pvp option and you will want to set it as true.
+In version 0.7.0 and above, there is an option command to allow you to configure different options in each arena. To use the command, "/cc options <id> <option> <value>". Down below are the following options available:
+
+| Option                | Type              | Description                                                                                                                             |
+|-----------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+|        perteam        |      Integer      | Sets the number of players allowed on each team, as a result sets the total players allowed in the arena.                               |
+|         reward        | Integer or Double | Sets the economical reward for the winning team. This value is then given to each team. This will do nothing if Vault is not installed. |
+|          pvp          |      Boolean      | Sets whether pvp is allowed in the arena.                                                                                               |
+|          name         |       String      | Sets the name of the arena which can be used to join or spectate as well as shown in the lobbysigns and game menus.                     |
+| border                | Boolean           | Determines whether the border feature is enabled in the arena.                                                                          |
+| border-spectator-only | Boolean           | Sets whether the border is only set for the spectators (true), or whether it is set for both the spectator and players (false)          |
+| border-extension      | Integer           | Sets the extension on the border, this will allow pushing the border farther way from the arena's edge or closer to the arena's edge.   |
 
 << [[Lobby Signs]] || Additional Information || [[API]] >>
