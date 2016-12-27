@@ -19,7 +19,7 @@ Blocks can now be configured to allow for other blocks to be paintable. To see t
 
 ## Arena Configuration
 
-In version 0.7.0 and above, there is an option command to allow you to configure different options in each arena. To use the command, "/cc options <id> <option> <value>". Down below are the following options available:
+In version 0.7.0 and above, there is an option command to allow you to configure different options in each arena. To use the command, "/cc options \<id> \<option> \<value>". Down below are the following options available:
 
 | Option                | Type              | Description                                                                                                                             |
 |-----------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
