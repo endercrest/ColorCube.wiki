@@ -19,7 +19,9 @@
 * cc.arena.disable - Disable arenas
 * cc.arena.enable - Enable arenas
 * cc.arena.setspawn - Set spawn points inside the arena
-* cc.arena.resetspawns - Reset all spawn points inside arena
+* cc.arena.removespawn - Reset all spawn points inside arena
+* cc.arena.goto - Goto Command permission
+* cc.arena.options - Set options for the arena.
 * cc.lobby.* - All lobby permissions
 * cc.lobby.create - Create lobbys for arena
 * cc.lobby.setlobbyspawn - Set lobby spawns
