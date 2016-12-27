@@ -5,6 +5,6 @@ Once the global lobby has been set, the next thing to do is make a selection wit
 
 ## Step 4: Settings Arena Spawns
 
-Now that the arena has been created, it is time to set the spawns. "/cc setspawn next" to set the next spawn point at the place were you are standing. The number of spots in your arena is determined by the number spawns that you set.
+Now that the arena has been created, it is time to set the team spawns. "/cc setspawn <team>" to set the team for each team. The available teams include red, green, blue, yellow. Not all the team spawn points must be set. The number of slots available is based on the total of spawns set, and the value of perTeam option is.
 
 << [[Global Lobby]] || Arenas || [[Arena Lobbies]] >>
