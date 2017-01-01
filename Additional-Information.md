@@ -30,5 +30,6 @@ In version 0.7.0 and above, there is an option command to allow you to configure
 | border                | Boolean           | Determines whether the border feature is enabled in the arena.                                                                          |
 | border-spectator-only | Boolean           | Sets whether the border is only set for the spectators (true), or whether it is set for both the spectator and players (false)          |
 | border-extension      | Integer           | Sets the extension on the border, this will allow pushing the border farther way from the arena's edge or closer to the arena's edge.   |
+| display-scores        | Boolean           | Sets whether to display the scores on the side of the players screen of the team scores during the game.   |
 
 << [[Lobby Signs]] || Additional Information || [[API]] >>
