@@ -13,4 +13,6 @@ Customizing lobby signs is super easy. In the plugin.yml under sign: you can set
 * status - The status of the game
 * spectators - The number of spectators in-game.
 
+---
+
 << [[Arena Lobbies]] || Lobby Signs || [[Additional Information]] >>
