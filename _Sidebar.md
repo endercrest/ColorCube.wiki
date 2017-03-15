@@ -7,7 +7,7 @@ ColorCube
 - [[Permissions]] 
 - [[API]]
 
-###Setup
+### Setup
 - [[Installing]]
 - [[Global Lobby]]
 - [[Arenas]]
