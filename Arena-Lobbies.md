@@ -7,4 +7,6 @@ With the arena being created. We now have to create a lobby where the players ge
 
 After creating the lobby you now need to set the spawn. Use the command /cc setlobbyspawn. It will set the spawn where you are standing.
 
+---
+
 << [[Arenas]] || Arena Lobbies || [[Lobby Signs]] >>
