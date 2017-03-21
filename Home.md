@@ -27,6 +27,7 @@ This mini-game is aimed to bring automation and fully functioning gaming system 
 Before starting this plugin, one plugin is required:
 * [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/) - Needed to create arenas and lobbies
 * [Vault](https://dev.bukkit.org/projects/vault) (Optional) - Adds economy support.
+* [BossBarAPI](https://www.spigotmc.org/resources/api-bossbarapi-1-7-1-8-1-9-1-10.7504/) (Option - MC 1.8.8 Only) - Adds better support for servers running MC 1.8.8 
 
 I would also recommend MuscleCraft's TexturePack: [Download Here](http://musclecraft.net/downloads/textures/Fruit_Salad_COLOR_CUBE_1.0.0.zip)
 
