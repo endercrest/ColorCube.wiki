@@ -1,4 +1,4 @@
-###Player Commands
+### Player Commands
 * /cc join <id/name> - Join a game
 * /cc leave - Leave the game
 * /cc arenalist - List of all arenas
